@@ -57,6 +57,20 @@ can [try Dahlia in your browser](https://capra.cs.cornell.edu/dahlia).
 
 [dahlia]: https://capra.cs.cornell.edu/dahlia
 
+## Hardware Communication Protocols 
+
+### [Paso, a Language for Testing and Debugging Hardware Protocols][paso]
+
+We're developing [Paso][], a new DSL for specifying hardware communication protocols at the register-transfer level (RTL). 
+A Paso protocol specification serves as a single source of truth for two tools: 
+an *interpreter* which checks that a hardware module's behavior conforms to the protocol spec,
+and a *reconstructor* which analyzes a waveform and checks for protocol violations.
+See two papers we've written about the [Paso language][paso1paper] and [a compiler from Paso protocols to hardware][paso2paper]. 
+
+[paso]: https://github.com/cucapra/protocols
+[paso1paper]: https://arxiv.org/abs/2606.13659
+[paso2paper]: https://arxiv.org/abs/2611.19533
+
 ## Software-Defined Networking
 
 ### [Rio, a Language for Programmable Packet Scheduling][rio]
